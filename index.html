@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KurtC 的 App</title>
+<meta name="description" content="KurtC 製作的 Android App">
+<link rel="icon" href="yaoit/icon.png">
+<style>
+  :root { --ink: #1a1a1a; --soft: #5c5c5c; --line: #d9d9d9; --page: #ffffff; --seal: #b2271d; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ededed; --soft: #a8a8a8; --line: #3a3a3a; --page: #141414; --seal: #e2695f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.75 system-ui, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+  main { max-width: 38rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+  h1 { font: 700 2.75rem/1.2 "Noto Serif TC", "Songti TC", "PMingLiU", serif; margin: 0; text-wrap: balance; }
+  a { color: inherit; text-underline-offset: .25em; }
+  a:hover { color: var(--seal); }
+  a:focus-visible { outline: 3px solid var(--seal); outline-offset: 3px; }
+  .soft { color: var(--soft); }
+  img { display: block; border-radius: 22%; }
+  ul { list-style: none; margin: 2.5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); }
+  li a { display: flex; gap: 1.125rem; align-items: center; padding: 1.25rem 0; text-decoration: none; }
+  li p { margin: 0; }
+  .name { font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
+</style>
+</head>
+<body>
+<main>
+<h1>KurtC 的 App</h1>
+<ul>
+  <li>
+    <a href="yaoit/">
+      <img src="yaoit/icon.png" alt="" width="64" height="64">
+      <div>
+        <p class="name">爻一下 <span lang="en">Yao It</span></p>
+        <p class="soft">時辰吉凶與農民曆</p>
+      </div>
+    </a>
+  </li>
+</ul>
+</main>
+</body>
+</html>
